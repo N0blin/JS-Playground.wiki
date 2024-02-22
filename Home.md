@@ -1,1 +1,4 @@
-Welcome to the JS-Playground wiki!
+Welcome to the JS-Playground wiki! Noah Geiger
+
+
+
